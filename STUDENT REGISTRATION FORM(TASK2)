@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h2>STUDENT REGISTRATION FORM</h2>
+
+    <form>
+
+        <h4>Personal Information</h4>
+
+        First Name:
+        <input type="text" name="firstname">
+        <br><br>
+
+        Last Name:
+        <input type="text" name="lastname">
+        <br><br>
+
+        Email Address:
+        <input type="email" name="email">
+        <br><br>
+
+        Phone Number:
+        <input type="tel" name="phone">
+        <br><br>
+
+        Date of Birth:
+        <input type="date" name="dob">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        Address:
+        <br>
+        <textarea name="address" rows="3" cols="50"></textarea>
+        <br><br>
+
+        Courses Interested in:
+        <br>
+
+        <input type="checkbox" name="course" value="Computer Science">
+        Computer Science
+        <br>
+
+        <input type="checkbox" name="course" value="Information Technology">
+        Information Technology
+        <br>
+
+        <input type="checkbox" name="course" value="Data Science">
+        Data Science
+        <br>
+
+        <input type="checkbox" name="course" value="Artificial Intelligence">
+        Artificial Intelligence
+        <br>
+
+        <input type="checkbox" name="course" value="Cyber Security">
+        Cyber Security
+        <br>
+
+        <input type="checkbox" name="course" value="Other">
+        Other:
+        <input type="text" name="othercourse">
+        <br><br>
+
+        Year of Study:
+        <br>
+
+        <input type="radio" name="year" value="1st Year">
+        1st Year
+        <br>
+
+        <input type="radio" name="year" value="2nd Year">
+        2nd Year
+        <br>
+
+        <input type="radio" name="year" value="3rd Year">
+        3rd Year
+        <br>
+
+        <input type="radio" name="year" value="4th Year">
+        4th Year
+        <br><br>
+
+        Department:
+
+        <select name="department">
+            <option value="">-- Select Department --</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Commerce</option>
+            <option>Mathematics</option>
+            <option>English</option>
+        </select>
+        <br><br>
+
+        Upload Photo:
+        <input type="file" name="photo" accept=".jpg,.jpeg,.png">
+        <br>
+        (JPG, PNG up to 2MB)
+
+        <br><br>
+
+        <h4>Account Information</h4>
+
+        Username:
+        <input type="text" name="username">
+        <br><br>
+
+        Password:
+        <input type="password" name="password">
+        <br><br>
+
+        Confirm Password:
+        <input type="password" name="confirm_password">
+        <br><br>
+
+        <input type="checkbox" name="terms">
+        I agree to the
+        <a href="#">Terms and Conditions</a>
+        and
+        <a href="#">Privacy Policy</a>.
+
+        <br><br>
+
+        <input type="submit" value="Submit Registration">
+
+        <input type="reset" value="Reset Form">
+
+        <button type="button">Custom Button</button>
+
+        <br><br>
+
+        Already have an account?
+        <a href="#">Login here</a>
+
+    </form>
+
+</body>
+</html>
